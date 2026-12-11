@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dilemma-citation-eval"
+version = "0.1.0"
+description = "Deterministic Scripture citation verifier, GRPO citation reward and a 120-question grounding benchmark (CPU only, no model calls)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Miles Illemann", email = "miles@dilemmalabs.dev" }]
+dependencies = ["numpy>=1.23"]
+
+[project.urls]
+Homepage = "https://dilemmalabs.dev"
+Repository = "https://github.com/milesillemann/dilemma-citation-eval"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+trl = ["trl>=0.12"]
+
+[project.scripts]
+dce-verify = "dilemma_citation_eval.verifier:main"
+dce-eval = "dilemma_citation_eval.eval_suite:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dilemma_citation_eval = ["data/*.tsv.gz", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

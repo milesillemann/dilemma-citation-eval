@@ -1,0 +1,12 @@
+{
+ "file": "openbible_eval_120.jsonl",
+ "n_questions": 120,
+ "seed": 1234,
+ "sha256": "4fae0c5977d823e72858dde7f38dfaa509e9114a25b14b478f20dfed3186445e",
+ "gold_refs_total": 478,
+ "gold_verses_total": 557,
+ "source": "OpenBible.info topic votes (https://www.openbible.info/labs/topic-search/)",
+ "licence": "Question/gold-verse mapping derived from OpenBible.info topic votes, CC-BY 4.0: credit 'OpenBible.info' in any publication. Verse text: BSB / KJV / WEB (public domain).",
+ "disjointness": "Gold verses and question topics were selected to be disjoint from the authors' internal training and locked-test questions; no gold verse is reused within the benchmark.",
+ "note": "OpenBible topic votes are also an input of the authors' hybrid retriever (topic signal), so retrieval on this benchmark is NOT independent of the data source: use it to measure citation faithfulness/grounding, not to claim retrieval generalisation."
+}
